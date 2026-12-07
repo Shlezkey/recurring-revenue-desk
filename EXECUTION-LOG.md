@@ -38,3 +38,10 @@
 - Gmail search for systeme.io and Recurring Revenue Desk in the last 14 days returned the eligible linked account error again. Notifications and replies unknown. No accessible social publishing connector, Search Console or affiliate dashboard. No external distribution performed.
 - Traffic, clicks, signups, paying referrals and commissions remain unknown. $0 spent. No unrelated accounts used.
 - No cosmetic website edits made: distribution access and verified conversion measurement are the bottlenecks. Minimum setup remains a dedicated project social account connected to a publishing tool, Gmail reconnection for project mail, and affiliate dashboard reporting. Source audit is not proof of traffic or revenue.
+
+## 2026-12-07 — Access recovery and deployment diagnosis
+- Reviewed prior execution log, README and homepage. Existing affiliate identifier retained; no cosmetic changes.
+- Gmail access recovered for the previously used Business Solutions Desk mailbox. Narrow search after Nov 29 for systeme.io or Recurring Revenue Desk returned no matching messages. No unrelated correspondence accessed or sent. This is not evidence of zero referrals.
+- Public homepage retrieval again failed in the web tool. Latest repository commit 343f97d652ccc024bdf2fda7f39a9174a967fab3 returned no push workflow runs; this does not prove Pages is disabled or broken. Owner can verify the actual deployment at https://github.com/Shlezkey/recurring-revenue-desk/settings/pages ; if disabled, select Deploy from a branch, main, /(root), and save. Do not change settings blindly if already configured.
+- No dedicated social publishing tool available in this session; no off-site publication. Search Console, affiliate dashboard, traffic, clicks, signups, paid referrals and commissions remain unknown. No verified paying referral. $0 spent.
+- Prioritize confirming public deployment and dedicated publishing access over additional content. Gmail reconnection is no longer a blocker for the checked mailbox.
