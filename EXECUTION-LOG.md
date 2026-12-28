@@ -59,3 +59,8 @@
 - Fresh public search and homepage retrieval: no matching indexed project page surfaced; direct retrieval failed. This is not proof of an outage or absence from search indexes.
 - Official vendor pricing and affiliate information reviewed (https://systeme.io/pricing/ and https://systeme.io/affiliate-program): free plan remains advertised, 60% qualifying commission advertised; no account-specific earnings verified. No paid service purchased.
 - Dedicated publishing and affiliate/analytics dashboard access remain unavailable; no external posts or outreach. Traffic, clicks, signups, paying referrals and commissions unknown. $0 spent. No redundant cosmetic changes.
+
+## 2026-12-28 — Referral verification and distribution access
+- Reviewed prior execution log and README. Narrow Gmail search for systeme.io, Recurring Revenue Desk or affiliate commission in the last 14 days returned only the separate Dec 25 Business Solutions Desk operations log; no systeme.io referral notification or prospect reply.
+- Public search returned no matching project page; direct homepage retrieval failed again. Vendor affiliate page accessible and updated December 2026: https://systeme.io/affiliate-program confirms 60% qualifying recurring commission and $30 payout threshold; account-specific metrics remain unknown.
+- Plugin directory confirms Metricool is not installed; no dedicated social channel or affiliate dashboard available. No external publication or outreach performed. No website edits or affiliate identifier changes. $0 spent. No verified paying referral; traffic, clicks, registrations and commissions unknown.
